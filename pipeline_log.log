@@ -1,0 +1,28 @@
+evdra@LAPTOP-O3UH7V3J:/mnt/d/boiinf/lab3$ python3 bio_pipeline.py
+ClearML Task: overwriting (reusing) task id=025fe99717764565b5dd1347b68a7400
+2026-06-08 23:31:39,482 - clearml.Task - INFO - No repository found, storing script code instead
+ClearML results page: https://app.clear.ml/projects/948a72cbc6394092ac1b2052d25c70a0/experiments/025fe99717764565b5dd1347b68a7400/output/log
+--- ШАГ 1: КАРТИРОВАНИЕ ---
+Запуск картирования...
+[M::bwa_idx_load_from_disk] read 0 ALT contigs
+[M::process] read 22440 sequences (3388440 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 78, 0, 0)    
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...        
+[M::mem_pestat] (25, 50, 75) percentile: (135, 187, 235)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 435)
+[M::mem_pestat] mean and std.dev: (177.06, 80.57)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 535)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 22440 reads in 1.944 CPU sec, 1.947 real sec
+[main] Version: 0.7.17-r1188
+[main] CMD: bwa mem micro_hg38.fa sample_1.fastq.gz sample_2.fastq.gz
+[main] Real time: 2.427 sec; CPU: 2.054 sec
+Конвертация в BAM...
+--- ШАГ 2: ВАЛИДАЦИЯ ---
+Расчет flagstat...
+Проверка порога...
+Процент картирования: 7.42%
+OK
+Пайплайн успешно завершен!
